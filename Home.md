@@ -29,9 +29,13 @@ if on linux:
 if on HPC:
 
 ## check outputs
+TBD
 
 # License
+TBD
 
 # Getting help
+TBD
 
 # Citing ATLAS
+TBD
