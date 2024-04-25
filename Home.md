@@ -5,6 +5,8 @@ TBD
 ## Functionality and main inputs/outputs
 TBD
 
+input/output variable definition and descriptions.
+
 ## Relevant publications
 TBD
 
@@ -42,10 +44,11 @@ yum install apptainer apptainer-suid
 
 ## prepare inputs
 TBD - demos, preprocessor
+TBD - adopt, preprocessing utility functions.
 
 ## run ATLAS with example inputs provided
-if on linux: 
-if on HPC:
+if on linux: docker
+if on HPC: singularity
 
 ## check outputs
 TBD
