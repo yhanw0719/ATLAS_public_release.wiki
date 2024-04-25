@@ -60,4 +60,6 @@ TBD
 TBD
 
 # Citing ATLAS
-TBD
+* Jin, Ling; Connor P. Jackson; Yuhan Wang; Qianmiao Chen; et al. (2024). Technology Progress and Clean Vehicle Policies on Fleet Turnover and Equity: Insights from Household Vehicle Fleet Micro-simulations with ATLAS. Transportation Planning and Technology. Forthcoming.
+* Ling Jin, Alina Lazar, Caitlin Brown, Bingrong Sun, Venu Garikapati, Srinath Ravulaparthy, Qianmiao Chen, Alexander Sim, Kesheng Wu, Thomas Wenzel, C. Anna Spurlock. (2022) “What Makes You Hold on to That Old Car? Joint Insights from Machine Learning and Multinomial Logit on Vehicle-level Transaction Decisions.” Front. Future Transp., Connected Mobility and Automation. https://doi.org/10.3389/ffutr.2022.894654.
+* Alina Lazar, Ling Jin, Caitlin Brown, C. Anna Spurlock, Alex Sim, Kesheng Wu. (2021) “Performance of the Gold Standard and Machine Learning in Predicting Vehicle Transactions”. IEEE International Conference on Big Data (Big Data), 3700-3704. DOI: 10.1109/BigData52589.2021.9671286
