@@ -29,21 +29,23 @@ Used aws instance 5ad.16xlarge which cost about $2.75/hour
 TBD
 1) install python & relevant packages
 
-apt-get -y install python3 python3-pip curl
+
+`apt-get -y install python3 python3-pip curl`
 
 
-cat requirements.txt | grep -v ^# | xargs -n 1 pip install
+`cat requirements.txt | grep -v ^# | xargs -n 1 pip install`
+
 (requirements.txt is in this git repo)
 
 
 2a) Linux (AWS/google cloud) - docker
 
-pip install --upgrade --force-reinstall --no-cache-dir docker-compose
+`pip install --upgrade --force-reinstall --no-cache-dir docker-compose`
 
 
 2b) HPC - singularity
 
-yum install apptainer apptainer-suid
+`yum install apptainer apptainer-suid`
 
 
 ## prepare inputs
