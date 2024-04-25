@@ -3,12 +3,14 @@
 ATLAS is a comprehensive vehicle transaction and technology adoption microsimulator. ATLAS evolves the fleet mix of individual households by simulating the transaction (vehicle addition, disposal, and replacement) and choice (vehicle type, vintage, powertrain, and tenure) decisions in response to the co-evolving demographics, land use, and vehicle technology simulations. Different from the existing vehicle models that are either static or aggregated (e.g. stock model), ATLAS is fully disaggregated and dynamic following a sequential and circumstantial decision-making trajectory. This fine-grained approach not only enhances the realism of the simulation but also provides a nuanced understanding of the dynamics inherent in vehicle fleet evolution. ATLAS outputs are fully compatible with subsequent agent-based transportation modeling system and can enable distributional effect analysis regarding the fleet turnover among heterogeneous populations. ATLAS expands the typical new sale focused vehicle choice modeling to including used vehicle transactions that are of increasing interests to understanding the vehicle adoption behavior among lower income households.
 
 ## Functionality and main inputs/outputs
+
+### Modeling Framework
+ATLAS consists of three major modules (Figure 1): (i) the static household fleet mix module; (ii) the dynamic vehicle transaction decision module; and (iii) the dynamic vehicle choice module. Currently, all constituent models are estimated and calibrated for the San Francisco Bay Area; the estimation and validation of each module is described in Jin et al. (2024). 
+
 TBD
 
-input/output variable definition and descriptions.
+### Input/output variable definitions and descriptions.
 
-## Relevant publications
-TBD
 
 # Getting Started
 ## source code
