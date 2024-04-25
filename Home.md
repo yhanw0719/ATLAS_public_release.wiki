@@ -9,10 +9,10 @@ ATLAS consists of three major modules (Figure 1): (i) the static household fleet
 
 ![Figure 1. ATLAS Modeling Framework ](https://github.com/yhanw0719/ATLAS_public_release/blob/main/flowchart.png?raw=true)
 
-TBD
+
 
 ### Input/output variable definitions and descriptions.
-
+TBD
 
 # Getting Started
 ## source code
