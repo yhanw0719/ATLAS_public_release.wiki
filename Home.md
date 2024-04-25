@@ -7,6 +7,7 @@ ATLAS is a comprehensive vehicle transaction and technology adoption microsimula
 ### Modeling Framework
 ATLAS consists of three major modules (Figure 1): (i) the static household fleet mix module; (ii) the dynamic vehicle transaction decision module; and (iii) the dynamic vehicle choice module. Currently, all constituent models are estimated and calibrated for the San Francisco Bay Area; the estimation and validation of each module is described in Jin et al. (2024). 
 
+![](https://github.com/yhanw0719/ATLAS_public_release/blob/main/flowchart.png?raw=true)
 TBD
 
 ### Input/output variable definitions and descriptions.
