@@ -23,17 +23,32 @@ TBD --> add link: lbnl it atlas repo here.
 * 128 GiB RAM
 Used aws instance 5ad.16xlarge which cost about $2.75/hour
 
+## prepare the environment - leverage containerized python3 and pip libraries and docker passthrough capabilities:
+
+The following is tested to work on a Ubuntu 22.04 machine with docker-compose installed (via apt or snap)
+
+```{bash}
+docker run -it --rm --entrypoint=python3 -v `pwd`:/mnt  -v /var/run/docker.sock:/var/run/docker.sock \
+  ghcr.io/tin6150/python:main  \
+  -u ./atlas_run.py -v   2>&1  |  tee ./atlas_log.TXT
+```
+
+`pwd` is dir with atlas run config and data:
+- atlas_run.py
+- atlas_settings.yaml
+- settings.env
+- atlas_input
+- atlas_output
 
 
-## prepare the environment
-TBD
+## prepare the environment - manual setup python3 and pip libraries on your computer
+
 1) install python & relevant packages
 
-
-`apt-get -y install python3 python3-pip curl`
-
-
-`cat requirements.txt | grep -v ^# | xargs -n 1 pip install`
+```{bash}
+apt-get -y install python3 python3-pip curl
+cat requirements.txt | grep -v ^# | xargs -n 1 pip install
+```
 
 (requirements.txt is in this git repo)
 
