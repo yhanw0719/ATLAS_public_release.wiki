@@ -59,7 +59,7 @@ if on linux: docker
 if on HPC: singularity
 
 ## check outputs
-TBD
+TBD - Yuhan R code to visualize the comparison and output figures.
 
 # License
 TBD
