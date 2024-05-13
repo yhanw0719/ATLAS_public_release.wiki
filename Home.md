@@ -23,49 +23,36 @@ TBD --> add link: lbnl it atlas repo here.
 * 128 GiB RAM
 Used aws instance 5ad.16xlarge which cost about $2.75/hour
 
-## prepare the environment - leverage containerized python3 and pip libraries and docker passthrough capabilities:
-
-The following is tested to work on a Ubuntu 22.04 machine with docker-compose installed (via apt or snap)
-
-```{bash}
-docker run -it --rm --entrypoint=python3 -v `pwd`:/mnt  -v /var/run/docker.sock:/var/run/docker.sock \
-  ghcr.io/tin6150/python:main  \
-  -u ./atlas_run.py -v   2>&1  |  tee ./atlas_log.TXT
-```
-
-`pwd` is dir with atlas run config and data:
-- atlas_run.py
-- atlas_settings.yaml
-- settings.env
-- atlas_input
-- atlas_output
 
 
-## prepare the environment - manual setup python3 and pip libraries on your computer
+## prepare the environment
 
-1) install python & relevant packages
-
+0) Ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
 ```{bash}
 apt-get -y install python3 python3-pip curl
-cat requirements.txt | grep -v ^# | xargs -n 1 pip install
 ```
 
+1) install supporting python libraries 
+
+```{bash}
+python3 -m venv ./virtual_env 
+source  ./virtual_env/bin/activate
+pip install -r requirements.txt
+pip install --upgrade --force-reinstall --no-cache-dir docker-compose
+```
 (requirements.txt is in this git repo)
-
-
-2a) Linux (AWS/google cloud) - docker
-
-`pip install --upgrade --force-reinstall --no-cache-dir docker-compose`
-
-
-2b) HPC - singularity
-
-`yum install apptainer apptainer-suid`
 
 
 ## prepare inputs
 TBD - demos, preprocessor
 TBD - adopt, preprocessing utility functions.
+
+The following files and dirs need to be available to the atlas container, bind mounded accordingly:
+- atlas_run.py
+- atlas_settings.yaml
+- settings.env
+- atlas_input
+- atlas_output
 
 ## run ATLAS with example inputs provided
 if on linux: docker
