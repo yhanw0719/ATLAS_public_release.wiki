@@ -58,7 +58,11 @@ The others are for example run purposes only, and can be deleted or replaced by 
 ```
 
 ## control settings via yaml file
-To customize your own ATLAS run, you can easily modify setup by revising atlas_settings.yaml. It should be found under $WORKDIR, if you have sucessfully cloned this git repo. Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
+For customizing your own ATLAS run, you can easily modify setup by revising atlas_settings.yaml. It should be found under $WORKDIR, if you have successfully cloned this git repo. 
+```
+vi $WORKDIR/atlas/atlas_settings.yaml
+```
+Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
 * start_year: simulation start year, recommended = 2017
 * end_year: simulation end year
 * vehicle_ownership_freq: simulation time step in years, recommended = 2
@@ -69,12 +73,42 @@ To customize your own ATLAS run, you can easily modify setup by revising atlas_s
 * atlas_rebfactor: whether to turn on rebate incentive, 0 = no, 1 = yes
 * atlas_taxfactor: 1 # whether to turn on tax credit incentive, 0 = no, 1 = yes
 
+Note: For ATLAS example runs, you do NOT need to modify anything, except "container_manager" option. 
 
-## run ATLAS with example inputs provided
-if on linux: docker
-if on HPC: singularity
 
-## check outputs
+## Check before running ATLAS
+We recommend checking the following to avoid common pitfalls:
+1) Double-check your setup in atlas_settings.yaml, especially container_manager, atlas_adscen, and atlas_num_processes. 
+2) Make sure you did not change the container version in atlas_settings.yaml. It should look like:
+```
+singularity_images:
+  atlas: docker://ghcr.io/lbnl-science-it/atlas:v2.0.12
+docker_images:
+  atlas: ghcr.io/lbnl-science-it/atlas:sfb-v2.0.12
+```
+3) For each simulation year (including start and end years, and steps in between), double-check you have a corresponding input folder that contains:
+```
+$WORKDIR/atlas/atlas_input/year*/blocks.csv
+$WORKDIR/atlas/atlas_input/year*/graves.csv  ## NOT needed for start year 2017
+$WORKDIR/atlas/atlas_input/year*/households.csv
+$WORKDIR/atlas/atlas_input/year*/jobs.csv
+$WORKDIR/atlas/atlas_input/year*/persons.csv
+$WORKDIR/atlas/atlas_input/year*/residential.csv
+```
+4) backup outputs from prior runs if useful and clean them before launching new runs:
+```
+rm $WORKDIR/atlas/atlas_input/year*/*RData
+rm $WORKDIR/atlas/atlas_output/*
+```
+
+## Launch ATLAS run
+This is just one easy single command:
+```
+python atlas_run.py -v
+```
+
+
+## Examine ATLAS outputs
 TBD - Yuhan R code to visualize the comparison and output figures.
 
 # License
