@@ -102,20 +102,25 @@ rm $WORKDIR/atlas/atlas_output/*
 ```
 
 ## Launch ATLAS run
-This is just one easy single command:
+Once your inputs and settings are ready, submit the python run script by:
 ```
 python atlas_run.py -v
 ```
 
-
 ## Examine ATLAS outputs
-TBD - Yuhan R code to visualize the comparison and output figures.
+After completing each simulation step, ATLAS will generate two output files for the corresponding output year:
+```
+$WORKDIR/atlas/atlas_output/
+$WORKDIR/atlas/atlas_output/
+``` 
+For example runs, each simulation step takes ~1-5 minutes and will output six files in total for 2017, 2019, and 2021. 
+
 
 # License
 TBD
 
 # Getting help
-TBD
+If you have further questions, please contact Dr. Ling Jin (ljin@lbl.gov). 
 
 # Citing ATLAS
 * Ling Jin, Connor P. Jackson, Yuhan Wang, Qianmiao Chen, et al. (2024). Technology Progress and Clean Vehicle Policies on Fleet Turnover and Equity: Insights from Household Vehicle Fleet Micro-simulations with ATLAS. Transportation Planning and Technology. Forthcoming.
