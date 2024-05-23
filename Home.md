@@ -14,40 +14,61 @@ ATLAS consists of three major modules (Figure 1): (i) the static household fleet
 ## source code
 To run ATLAS, it is NOT needed to access the source code repo, as it has been containerized and can be called by following our step-by-step guide below. If you are interested, an archive of ATLAS source code can be found in "source" folder within this repo. Alternatively, the latest source code used for building ATLAS container are stored in https://github.com/lbnl-science-it/atlas.
 
-
 ## recommended hardware requirements
 * 64 vCPU
 * 128 GiB RAM
 * Our test is done on an AWS instance (5ad.16xlarge) which cost about $2.75/hour
 
 ## prepare the environment
-
-0) Ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
+First, ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
 ```{bash}
 apt-get -y install python3 python3-pip curl
 ```
-
-1) install supporting python libraries 
-
+Then, make sure to install supporting python libraries 
 ```{bash}
 python3 -m venv ./virtual_env 
 source  ./virtual_env/bin/activate
 pip install -r requirements.txt
 pip install --upgrade --force-reinstall --no-cache-dir docker-compose
 ```
-(requirements.txt is in this git repo)
-
+Note that requirements.txt can be found in this git repo.
 
 ## prepare inputs
-TBD - demos, preprocessor
-TBD - adopt, preprocessing utility functions.
+You can clone this git repo by 
+```
+git clone https://github.com/yhanw0719/ATLAS_public_release.git
+```
+This folder can be renamed, and hereafter I will refer to it as $WORKDIR. Then download data from: https://www.dropbox.com/home/ATLAS_public_release/atlas, and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
+```
+/$WORKDIR/atlas/atlas_input/accessbility_2015.RData
+/$WORKDIR/atlas/atlas_input/accessbility2017.RData
+/$WORKDIR/atlas/atlas_input/cpi.csv
+/$WORKDIR/atlas/atlas_input/modeaccessibility.csv
+/$WORKDIR/atlas/atlas_input/psid_names.Rdat
+/$WORKDIR/atlas/atlas_input/adopt/baseline/*
+/$WORKDIR/atlas/atlas_input/adopt/ess_cons/*
+/$WORKDIR/atlas/atlas_input/adopt/zev_mandate/*
+```
+The others are for example run purposes only, and can be deleted or replaced by user inputs for real ATLAS runs. They include:
+```
+/$WORKDIR/atlas/atlas_input/year2017/*
+/$WORKDIR/atlas/atlas_input/year2019/*
+/$WORKDIR/atlas/atlas_input/year2021/*
+/$WORKDIR/atlas/atlas_input/adopt/example/*
+```
 
-The following files and dirs need to be available to the atlas container, bind mounded accordingly:
-- atlas_run.py
-- atlas_settings.yaml
-- settings.env
-- atlas_input
-- atlas_output
+## control settings via yaml file
+To customize your own ATLAS run, you can easily modify setup by revising atlas_settings.yaml. It should be found under $WORKDIR, if you have sucessfully cloned this git repo. Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
+* start_year: simulation start year, recommended = 2017
+* end_year: simulation end year
+* vehicle_ownership_freq: simulation time step in years, recommended = 2
+* container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or other Non-HPC Linux environments, put "docker" here. 
+* pull_latest: whether to pull the latest container when launching ATLAS run, default = TRUE
+* atlas_adscen: name of ADOPT scenario to be used (you can find corresponding folder names under $WORKDIR/atlas/atlas_input/adopt); available options include: example = for example run only, baseline = central base case; ess_cons = assuming staganating battery price (conservative case), zev_mandate = assuming 2035 zero-emission vehicles mandate (aggressive case)
+* atlas_num_processes: number of processors to be used, default = 10  
+* atlas_rebfactor: whether to turn on rebate incentive, 0 = no, 1 = yes
+* atlas_taxfactor: 1 # whether to turn on tax credit incentive, 0 = no, 1 = yes
+
 
 ## run ATLAS with example inputs provided
 if on linux: docker
