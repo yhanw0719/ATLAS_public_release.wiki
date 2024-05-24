@@ -78,14 +78,8 @@ Note: For ATLAS example runs, you do NOT need to modify anything, except "contai
 
 ## Check before running ATLAS
 We recommend checking the following to avoid common pitfalls:
-1) Double-check your setup in atlas_settings.yaml, especially container_manager, atlas_adscen, and atlas_num_processes. Note that if you encounter "error reading from connection", it can be a hint of your atlas_num_processes being too large. 
-2) Make sure you did not accidentally change the container version in atlas_settings.yaml. It should look like:
-```
-singularity_images:
-  atlas: docker://ghcr.io/lbnl-science-it/atlas:v2.0.12
-docker_images:
-  atlas: ghcr.io/lbnl-science-it/atlas:sfb-v2.0.12
-```
+1) Make sure you pull the latest atlas_settings.yaml from this git repo, so that the container version number is set to be up-to-date.
+2) Double-check your setup in atlas_settings.yaml, especially container_manager, atlas_adscen, and atlas_num_processes. Note that if you encounter "error reading from connection", it can be a hint of your atlas_num_processes being too large. 
 3) For each simulation year (including start and end years, and steps in between), double-check you have a corresponding input folder that contains:
 ```
 $WORKDIR/atlas/atlas_input/year*/blocks.csv
@@ -114,9 +108,7 @@ After completing each simulation step, ATLAS will generate two output files for 
 $WORKDIR/atlas/atlas_output/
 $WORKDIR/atlas/atlas_output/
 ``` 
-For example runs, each simulation step takes ~1-5 minutes. Example outputs for years 2017, 2019, 2021 can be downloaded here: 
-
-An example R script is also provided and can be tailored to make example visualizations below:
+For example runs, each simulation step takes ~1-5 minutes. Example outputs for year 2017 can be downloaded here to get a sense of how outputs look like: https://www.dropbox.com/home/ATLAS_public_release/example_outputs. An R script is also provided in the same folder for making example visualizations below:
 
 
 # Getting help
