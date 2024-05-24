@@ -20,7 +20,12 @@ To run ATLAS, it is NOT needed to access the source code repo, as it has been co
 * Our test is done on an AWS instance (5ad.16xlarge) which cost about $2.75/hour
 
 ## prepare the environment
-First, ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
+First, clone this git repo by 
+```
+git clone https://github.com/yhanw0719/ATLAS_public_release.git
+```
+
+Next, ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
 ```{bash}
 apt-get -y install python3 python3-pip curl
 ```
@@ -33,12 +38,9 @@ pip install --upgrade --force-reinstall --no-cache-dir docker-compose
 ```
 Note that requirements.txt can be found in this git repo.
 
+
 ## prepare inputs
-You can clone this git repo by 
-```
-git clone https://github.com/yhanw0719/ATLAS_public_release.git
-```
-This folder can be renamed, and hereafter I will refer to it as $WORKDIR. Then download data from: https://www.dropbox.com/home/ATLAS_public_release/atlas, and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
+Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download data from: https://www.dropbox.com/home/ATLAS_public_release/atlas, and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
 ```
 /$WORKDIR/atlas/atlas_input/accessbility_2015.RData
 /$WORKDIR/atlas/atlas_input/accessbility2017.RData
