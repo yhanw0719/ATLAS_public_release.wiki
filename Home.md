@@ -110,9 +110,11 @@ $WORKDIR/atlas/atlas_output/
 ``` 
 For example runs, each simulation step takes ~1-5 minutes. Example outputs for year 2017 can be downloaded here to get a sense of how outputs look like: https://www.dropbox.com/home/ATLAS_public_release/example_outputs. An R script is also provided in the same folder for making example visualizations below:
 
+![Figure 2. Example Visuals ](https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_number_of_vehicles_distribution.png?raw=true)
 
 # Getting help
 If you have further questions, please contact Dr. Ling Jin (ljin@lbl.gov). 
+
 
 # Citing ATLAS
 * Ling Jin, Connor P. Jackson, Yuhan Wang, Qianmiao Chen, et al. (2024). Technology Progress and Clean Vehicle Policies on Fleet Turnover and Equity: Insights from Household Vehicle Fleet Micro-simulations with ATLAS. Transportation Planning and Technology. Forthcoming.
