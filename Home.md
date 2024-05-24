@@ -109,8 +109,10 @@ $WORKDIR/atlas/atlas_output/
 $WORKDIR/atlas/atlas_output/
 ``` 
 For example runs, each simulation step takes ~1-5 minutes. Example outputs for year 2017 can be downloaded here to get a sense of how outputs look like: https://www.dropbox.com/home/ATLAS_public_release/example_outputs. An R script is also provided in the same folder for making example visualizations below:
+<img src="https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_number_of_vehicles_distribution.png?raw=true" width="400" height="300">
+<img src="https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_powertrain_distribution.png?raw=true" width="400" height="300">
+<img src="https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_bodytype_distribution.png?raw=true" width="400" height="300">
 
-![Figure 2. Example Visuals ](https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_number_of_vehicles_distribution.png?raw=true)
 
 # Getting help
 If you have further questions, please contact Dr. Ling Jin (ljin@lbl.gov). 
