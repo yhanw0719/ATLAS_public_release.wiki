@@ -63,7 +63,7 @@ For customizing your own ATLAS run, you can easily modify setup by revising atla
 vi $WORKDIR/atlas/atlas_settings.yaml
 ```
 Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
-* start_year: simulation start year, recommended = 2017
+* start_year: simulation start year, recommended = 2017 (Note that the start year also gets simulated)
 * end_year: simulation end year
 * vehicle_ownership_freq: simulation time step in years, recommended = 2
 * container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or other Non-HPC Linux environments, put "docker" here. 
