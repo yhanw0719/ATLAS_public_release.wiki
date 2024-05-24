@@ -40,7 +40,7 @@ Note that requirements.txt can be found in this git repo.
 
 
 ## prepare inputs
-Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download data from: https://www.dropbox.com/home/ATLAS_public_release/atlas, and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
+Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download data from [here](https://www.dropbox.com/scl/fo/f96clg7z6xffrmxrx7olz/AO8woF0ynmTOGqMTAUBWgAs?rlkey=cz9ja685zvzhwnhlk0rtgwirz&st=0ne03luv&dl=0), and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
 ```
 /$WORKDIR/atlas/atlas_input/accessbility_2015.RData
 /$WORKDIR/atlas/atlas_input/accessbility2017.RData
@@ -110,7 +110,7 @@ After completing each simulation step, ATLAS will generate two output files for 
 $WORKDIR/atlas/atlas_output/
 $WORKDIR/atlas/atlas_output/
 ``` 
-For example runs, each simulation step takes ~1-5 minutes. Example outputs for year 2017 can be downloaded here to get a sense of how outputs look like: https://www.dropbox.com/home/ATLAS_public_release/example_outputs. An R script is also provided in the same folder for making example visualizations below:
+For example runs, each simulation step takes ~1-5 minutes. Example outputs for year 2017 can be downloaded [here](https://www.dropbox.com/scl/fo/mslyoy8x7m1i1drzuba3x/AODcw1QaXxO8LsMOy1ywH-Y?rlkey=fkgklra0ilqentx7o6n438bqa&st=t3m7wrxk&dl=0) to get a sense of how outputs look like. An R script is also provided in the same folder for making example visualizations below:
 
 <img src="https://github.com/yhanw0719/ATLAS_public_release/blob/main/example_powertrain_distribution.png?raw=true" width="400" height="300">
 
