@@ -78,8 +78,8 @@ Note: For ATLAS example runs, you do NOT need to modify anything, except "contai
 
 ## Check before running ATLAS
 We recommend checking the following to avoid common pitfalls:
-1) Double-check your setup in atlas_settings.yaml, especially container_manager, atlas_adscen, and atlas_num_processes. 
-2) Make sure you did not change the container version in atlas_settings.yaml. It should look like:
+1) Double-check your setup in atlas_settings.yaml, especially container_manager, atlas_adscen, and atlas_num_processes. Note that if you encounter "error reading from connection", it can be a hint of your atlas_num_processes being too large. 
+2) Make sure you did not accidentally change the container version in atlas_settings.yaml. It should look like:
 ```
 singularity_images:
   atlas: docker://ghcr.io/lbnl-science-it/atlas:v2.0.12
@@ -95,6 +95,7 @@ $WORKDIR/atlas/atlas_input/year*/jobs.csv
 $WORKDIR/atlas/atlas_input/year*/persons.csv
 $WORKDIR/atlas/atlas_input/year*/residential.csv
 ```
+You should also have other inputs as listed in "prepare inputs" step. 
 4) backup outputs from prior runs if useful and clean them before launching new runs:
 ```
 rm $WORKDIR/atlas/atlas_input/year*/*RData
@@ -113,11 +114,10 @@ After completing each simulation step, ATLAS will generate two output files for 
 $WORKDIR/atlas/atlas_output/
 $WORKDIR/atlas/atlas_output/
 ``` 
-For example runs, each simulation step takes ~1-5 minutes and will output six files in total for 2017, 2019, and 2021. 
+For example runs, each simulation step takes ~1-5 minutes. Example outputs for years 2017, 2019, 2021 can be downloaded here: 
 
+An example R script is also provided and can be tailored to make example visualizations below:
 
-# License
-TBD
 
 # Getting help
 If you have further questions, please contact Dr. Ling Jin (ljin@lbl.gov). 
