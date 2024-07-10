@@ -47,16 +47,13 @@ Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download da
 /$WORKDIR/atlas/atlas_input/cpi.csv
 /$WORKDIR/atlas/atlas_input/modeaccessibility.csv
 /$WORKDIR/atlas/atlas_input/psid_names.Rdat
-/$WORKDIR/atlas/atlas_input/adopt/baseline/*
-/$WORKDIR/atlas/atlas_input/adopt/ess_cons/*
-/$WORKDIR/atlas/atlas_input/adopt/zev_mandate/*
 ```
 The others are for example run purposes only, and can be deleted or replaced by user inputs for real ATLAS runs. They include:
 ```
-/$WORKDIR/atlas/atlas_input/year2017/*
-/$WORKDIR/atlas/atlas_input/year2019/*
-/$WORKDIR/atlas/atlas_input/year2021/*
-/$WORKDIR/atlas/atlas_input/adopt/example/*
+/$WORKDIR/atlas/atlas_input/year2017/* ## population data of year 2017 from DEMOS
+/$WORKDIR/atlas/atlas_input/year2019/* ## population data of year 2018 from DEMOS
+/$WORKDIR/atlas/atlas_input/year2021/* ## population data of year 2018 from DEMOS
+/$WORKDIR/atlas/atlas_input/adopt/example/* ## Aggregated vehicle sales and sales weighted vehicle attributes from ADOPT  
 ```
 
 ## control settings via yaml file
