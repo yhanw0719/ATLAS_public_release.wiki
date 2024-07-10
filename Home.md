@@ -66,7 +66,7 @@ Below is a dictionary of parameters that can be fine-tuned in the yaml file. Par
 * start_year: simulation start year, recommended = 2017 (Note that the start year also gets simulated)
 * end_year: simulation end year
 * vehicle_ownership_freq: simulation time step in years, recommended = 2
-* container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or other Non-HPC Linux environments, put "docker" here. 
+* container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or Mac environments, put "docker" here. 
 * pull_latest: whether to pull the latest container when launching ATLAS run, default = TRUE
 * atlas_adscen: name of ADOPT scenario to be used (you can find corresponding folder names under $WORKDIR/atlas/atlas_input/adopt); available options include: example = for example run only, baseline = central base case; ess_cons = assuming staganating battery price (conservative case), zev_mandate = assuming 2035 zero-emission vehicles mandate (aggressive case)
 * atlas_num_processes: number of processors to be used, default = 10  
