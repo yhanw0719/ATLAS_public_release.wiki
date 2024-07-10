@@ -15,6 +15,7 @@ ATLAS consists of three major modules (Figure 1): (i) the static household fleet
 To run ATLAS, it is NOT needed to access the source code repo, as it has been containerized and can be called by following our step-by-step guide below. If you are interested, an archive of ATLAS source code can be found in "source" folder within this repo. Alternatively, the latest source code used for building ATLAS container are stored in https://github.com/lbnl-science-it/atlas.
 
 ## recommended hardware requirements
+To run the entire San Francisco Bay Area population of vehicles, the following hardware specs are recommended:
 * 64 vCPU
 * 128 GiB RAM
 * Our test is done on an AWS instance (5ad.16xlarge) which cost about $2.75/hour
