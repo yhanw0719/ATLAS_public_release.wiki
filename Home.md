@@ -41,6 +41,14 @@ Note that requirements.txt can be found in this git repo.
 
 
 ## prepare inputs
+
+### extract population data from DEMOS
+data_clean.py
+
+### preprocessing ADOPT
+
+## example runs
+
 Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download data from [here](https://www.dropbox.com/scl/fo/f96clg7z6xffrmxrx7olz/AO8woF0ynmTOGqMTAUBWgAs?rlkey=cz9ja685zvzhwnhlk0rtgwirz&st=0ne03luv&dl=0), and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
 ```
 /$WORKDIR/atlas/atlas_input/accessbility_2015.RData
