@@ -26,14 +26,24 @@ First, clone this git repo by
 git clone https://github.com/yhanw0719/ATLAS_public_release.git
 ```
 
-Next, ensure python, pip, and curl packages are available on your machine.  If you are in Ubuntu and other Debian derivative OS, this command ensures they are installed:
+Next, ensure python3, pip, and curl packages are available on your machine. For example, if you are in Ubuntu and other Debian derivative OS (e.g. Ubuntu instances on AWS), this command ensures they are installed:
 ```{bash}
 apt-get -y install python3 python3-pip curl
 ```
-Then, make sure to install supporting python libraries 
+
+If you are on Mac, this command will ensure they are installed:
 ```{bash}
-python3 -m venv ./virtual_env 
-source  ./virtual_env/bin/activate
+brew install python 
+brew install pip 
+brew install curl
+```
+
+Then, make sure to install supporting python libraries. The following example will work if you are on a Ubuntu Linux environment: (1) activating a python virtual environment for pip install; (2) install the required python packages listed in the file requirements.txt.
+
+```{bash}
+python3 -m venv ~/atlas_virtual_env 
+source  ~/atlas_virtual_env/bin/activate
+cd /the_run_document_dir/
 pip install -r requirements.txt
 pip install --upgrade --force-reinstall --no-cache-dir docker-compose
 ```
