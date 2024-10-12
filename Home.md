@@ -31,7 +31,7 @@ Next, ensure python3, pip, and curl packages are available on your machine. For 
 apt-get -y install python3 python3-pip curl
 ```
 
-If you are on Mac, this command will ensure they are installed:
+If you are on Mac, these commands will ensure they are installed:
 ```{bash}
 brew install python 
 brew install pip 
