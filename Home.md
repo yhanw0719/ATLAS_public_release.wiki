@@ -72,7 +72,7 @@ The others are for example run purposes only, and can be deleted or replaced by 
 /$WORKDIR/atlas/atlas_input/year2017/* ## population data of year 2017 from DEMOS
 /$WORKDIR/atlas/atlas_input/year2019/* ## population data of year 2018 from DEMOS
 /$WORKDIR/atlas/atlas_input/year2021/* ## population data of year 2018 from DEMOS
-/$WORKDIR/atlas/atlas_input/adopt/example/* ## Aggregated vehicle sales and sales weighted vehicle attributes from ADOPT  
+/$WORKDIR/atlas/atlas_input/adopt/example/* ## Aggregated vehicle sales and sales weighted vehicle attributes from ADOPT for the tutorial run  
 ```
 
 ## control settings via yaml file
@@ -81,17 +81,17 @@ For customizing your own ATLAS run, you can easily modify setup by revising atla
 vi $WORKDIR/atlas/atlas_settings.yaml
 ```
 Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
-* start_year: simulation start year, recommended = 2017 (Note that the start year also gets simulated)
+* start_year: simulation start year, for SFB simulation, the start year should be set to 2017 (Note that the start year also gets simulated)
 * end_year: simulation end year
-* vehicle_ownership_freq: simulation time step in years, recommended = 2
+* vehicle_ownership_freq: simulation time step in years, can be 1 or 2
 * container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or Mac environments, put "docker" here. 
 * pull_latest: whether to pull the latest container when launching ATLAS run, default = TRUE
-* atlas_adscen: name of ADOPT scenario to be used (you can find corresponding folder names under $WORKDIR/atlas/atlas_input/adopt); available options include: example = for example run only, baseline = central base case; ess_cons = assuming staganating battery price (conservative case), zev_mandate = assuming 2035 zero-emission vehicles mandate (aggressive case)
-* atlas_num_processes: number of processors to be used, default = 10  
+* atlas_adscen: name of ADOPT scenario to be used (you can find corresponding folder names under $WORKDIR/atlas/atlas_input/adopt); available options include: example = for tutorial run only, baseline = central base case; ess_cons = assuming staganating battery price (conservative case), zev_mandate = assuming 2035 zero-emission vehicles mandate (aggressive case)
+* atlas_num_processes: number of processors to be used for parallel simulation, default = 10  
 * atlas_rebfactor: whether to turn on rebate incentive, 0 = no, 1 = yes
 * atlas_taxfactor: 1 # whether to turn on tax credit incentive, 0 = no, 1 = yes
 
-Note: For ATLAS example runs, you do NOT need to modify anything, except "container_manager" option. 
+Note: For ATLAS tutorial runs, you do NOT need to modify anything, except "container_manager" option. 
 
 
 ## Check before running ATLAS
